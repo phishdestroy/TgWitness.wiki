@@ -2,19 +2,13 @@
 
 # TgWitness Wiki
 
+[Project](https://github.com/phishdestroy/TgWitness/blob/main/README.md) · [Documentation](https://github.com/phishdestroy/TgWitness/blob/main/docs/README.md) · [Wiki](https://github.com/phishdestroy/TgWitness/wiki/Home) · [Support](https://github.com/phishdestroy/TgWitness/blob/main/.github/SUPPORT.md)
+
+
 **From your first demo to a verifiable handoff.** Practical guides for observing
 Telegram, reviewing captured changes and running your own workspace.
 
-[Try the demo](https://github.com/phishdestroy/TgWitness/wiki/Getting-Started) · [Work a case](https://github.com/phishdestroy/TgWitness/wiki/Investigations) · [Verify a handoff](https://github.com/phishdestroy/TgWitness/wiki/Exports-and-Verification) · [Find an answer](https://github.com/phishdestroy/TgWitness/wiki/FAQ)
-
-## A case in motion
-
-A 12-second concept film: follow connections across sources and keep the captured
-record together. The examples are fictional.
-
-![Concept film: four sources share one destination and the case keeps the connected records for a signed handoff. Fictional records.](https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/investigation.gif)
-
-[Download the film (MP4)](https://github.com/phishdestroy/TgWitness/blob/main/docs/assets/presentation/investigation.mp4) · [Both films and animated explanations](https://github.com/phishdestroy/TgWitness/blob/main/docs/SHOWCASE.md)
+[Get started](https://github.com/phishdestroy/TgWitness/wiki/Getting-Started) · [Find an answer](https://github.com/phishdestroy/TgWitness/wiki/FAQ) · [Solve a problem](https://github.com/phishdestroy/TgWitness/wiki/Troubleshooting) · [Technical reference](https://github.com/phishdestroy/TgWitness/blob/main/docs/README.md) · [Films and animations](https://github.com/phishdestroy/TgWitness/blob/main/docs/SHOWCASE.md)
 
 ## Start here
 
