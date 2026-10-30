@@ -1,4 +1,9 @@
-![The investigation handbook — From your first capture to a verifiable handoff.](https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/wiki-home.svg)
+<picture>
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/repository-cover-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/repository-cover-static.svg">
+  <source media="(max-width: 640px)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/repository-cover-mobile.webp">
+  <img src="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/repository-cover.webp" width="1200" alt="TgWitness — your Telegram observation workspace. Capture, investigate and verify.">
+</picture>
 
 # TgWitness Wiki
 
@@ -8,31 +13,7 @@
 **From your first demo to a verifiable handoff.** Practical guides for observing
 Telegram, reviewing captured changes and running your own workspace.
 
-[Get started](https://github.com/phishdestroy/TgWitness/wiki/Getting-Started) · [Find an answer](https://github.com/phishdestroy/TgWitness/wiki/FAQ) · [Solve a problem](https://github.com/phishdestroy/TgWitness/wiki/Troubleshooting) · [Technical reference](https://github.com/phishdestroy/TgWitness/blob/main/docs/README.md) · [Films and animations](https://github.com/phishdestroy/TgWitness/blob/main/docs/SHOWCASE.md)
-
-## Watch the investigation
-
-Follow sources into a case file, preserve the observed record and prepare a signed
-handoff. A 12-second illustrated introduction with fictional records; no audio.
-
-https://github.com/user-attachments/assets/caeec3e4-6156-4f3e-a840-d4c2f346717e
-
-[Download MP4](https://github.com/phishdestroy/TgWitness/blob/main/docs/assets/presentation/investigation-overview.mp4) · [Watch all three films](https://github.com/phishdestroy/TgWitness/blob/main/docs/SHOWCASE.md)
-
-## Start here
-
-1. [Try the demo and install](https://github.com/phishdestroy/TgWitness/wiki/Getting-Started).
-2. [Connect a dedicated account](https://github.com/phishdestroy/TgWitness/wiki/Accounts).
-3. [Choose sources and start observation](https://github.com/phishdestroy/TgWitness/wiki/Collection).
-4. [Export a record and verify it](https://github.com/phishdestroy/TgWitness/wiki/Exports-and-Verification).
-
-**First successful check:** a new message from a chat you control appears in the journal; its edit becomes another version; its deletion notice leaves the captured content available. Check the signed export too. This checks that particular sequence, not every possible Telegram event.
-
-### See what stays after an edit or deletion
-
-https://github.com/user-attachments/assets/ab0f56e8-1834-47ce-9fff-c88dc5887389
-
-12 seconds · Silent · Fictional records · [Download MP4](https://github.com/phishdestroy/TgWitness/blob/main/docs/assets/presentation/message-history.mp4) · [Collection guide](https://github.com/phishdestroy/TgWitness/wiki/Collection)
+[Try the demo](https://phishdestroy.github.io/TgWitness/demo/) · [Setup guide](https://github.com/phishdestroy/TgWitness/wiki/Getting-Started) · [Modes & evidence](https://phishdestroy.github.io/TgWitness/guides/modes.html) · [Find an answer](https://github.com/phishdestroy/TgWitness/wiki/FAQ)
 
 ## Choose a guide
 
@@ -46,6 +27,8 @@ https://github.com/user-attachments/assets/ab0f56e8-1834-47ce-9fff-c88dc5887389
 ![Observe, preserve and verify.](https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/workflow.svg)
 
 Need a term explained? Open the [glossary](https://github.com/phishdestroy/TgWitness/wiki/Glossary).
+
+[S3 off-site copy and recovery](https://phishdestroy.github.io/TgWitness/docs/exports/#s3) · [Troubleshooting](https://github.com/phishdestroy/TgWitness/wiki/Troubleshooting) · [Technical reference](https://github.com/phishdestroy/TgWitness/blob/main/docs/README.md)
 
 
 ![Section divider](https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/divider.svg)
