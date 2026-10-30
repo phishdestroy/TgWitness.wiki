@@ -25,6 +25,7 @@
 
 **Project**
 
+- [Operator incompatibility notice](https://github.com/phishdestroy/TgWitness/wiki/Operator-Incompatibility)
 - [Licence and use restriction](https://github.com/phishdestroy/TgWitness/blob/main/docs/TAYLOR-WESSING-EXCLUSION.md)
 - [Complete project guide](https://github.com/phishdestroy/TgWitness/blob/main/docs/PROJECT-GUIDE.md)
 - [Technical documentation](https://github.com/phishdestroy/TgWitness/blob/main/docs/README.md)

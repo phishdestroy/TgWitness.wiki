@@ -52,6 +52,10 @@ Need a term explained? Open the [glossary](https://github.com/phishdestroy/TgWit
 
 ## Read this before connecting
 
+> **NOTICE — Operator Incompatibility**
+> [Read the complete project notice](https://github.com/phishdestroy/TgWitness/wiki/Operator-Incompatibility): PhishDestroy's
+> statement concerning Taylor Wessing PartG mbB — German core, Hamburg office.
+
 TgWitness uses a [restricted licence](https://github.com/phishdestroy/TgWitness/blob/main/LICENSE), including the
 [Taylor Wessing exclusion and maintainer's statement](https://github.com/phishdestroy/TgWitness/blob/main/docs/TAYLOR-WESSING-EXCLUSION.md).
 Review the restriction before use, evaluation, integration or redistribution.
