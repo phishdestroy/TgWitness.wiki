@@ -10,6 +10,15 @@ Telegram, reviewing captured changes and running your own workspace.
 
 [Get started](https://github.com/phishdestroy/TgWitness/wiki/Getting-Started) · [Find an answer](https://github.com/phishdestroy/TgWitness/wiki/FAQ) · [Solve a problem](https://github.com/phishdestroy/TgWitness/wiki/Troubleshooting) · [Technical reference](https://github.com/phishdestroy/TgWitness/blob/main/docs/README.md) · [Films and animations](https://github.com/phishdestroy/TgWitness/blob/main/docs/SHOWCASE.md)
 
+## Watch the investigation
+
+Follow sources into a case file, preserve the observed record and prepare a signed
+handoff. A 12-second illustrated introduction with fictional records; no audio.
+
+https://github.com/user-attachments/assets/caeec3e4-6156-4f3e-a840-d4c2f346717e
+
+[Download MP4](https://github.com/phishdestroy/TgWitness/blob/main/docs/assets/presentation/investigation-overview.mp4) · [Watch all three films](https://github.com/phishdestroy/TgWitness/blob/main/docs/SHOWCASE.md)
+
 ## Start here
 
 1. [Try the demo and install](https://github.com/phishdestroy/TgWitness/wiki/Getting-Started).
@@ -18,6 +27,12 @@ Telegram, reviewing captured changes and running your own workspace.
 4. [Export a record and verify it](https://github.com/phishdestroy/TgWitness/wiki/Exports-and-Verification).
 
 **First successful check:** a new message from a chat you control appears in the journal; its edit becomes another version; its deletion notice leaves the captured content available. Check the signed export too. This checks that particular sequence, not every possible Telegram event.
+
+### See what stays after an edit or deletion
+
+https://github.com/user-attachments/assets/ab0f56e8-1834-47ce-9fff-c88dc5887389
+
+12 seconds · Silent · Fictional records · [Download MP4](https://github.com/phishdestroy/TgWitness/blob/main/docs/assets/presentation/message-history.mp4) · [Collection guide](https://github.com/phishdestroy/TgWitness/wiki/Collection)
 
 ## Choose a guide
 
