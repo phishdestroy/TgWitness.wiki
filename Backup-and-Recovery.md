@@ -32,7 +32,7 @@ A signed evidence export is a handoff artifact. A restorable service backup must
 | Custom data directory | The entire configured directory |
 | Docker | The entire `/data` volume, using the same Compose project |
 | External vault key | The original master-key file, separately protected |
-| Witness / Proof | Their separate data directories, keys, configuration and required secret files |
+| Witness | Their separate data directories, keys, configuration and required secret files |
 
 Include every workspace under `profiles/`, media, databases, checkpoints, hidden files, vault keys and vault metadata. Preserve `.env`, custom configuration and HTTPS certificate volumes as appropriate. Protect the backup as account-access material.
 

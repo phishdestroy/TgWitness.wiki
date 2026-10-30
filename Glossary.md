@@ -44,7 +44,6 @@
 | Panel token | The secret granting control of all workspaces through the panel |
 | Witness token | A scoped secret for reading signed boundaries, counters and health |
 | Witness | A separately keyed observer of the collector's signed statements |
-| Proof monitor | A read-only dashboard of signed capture counters and health |
 | People profile | Derived observations about a Telegram ID, with references to saved records |
 | FloodWait | A Telegram instruction to wait before making further requests |
 | MTProxy | A Telegram transport proxy; not a general HTTPS proxy |

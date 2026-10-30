@@ -44,7 +44,7 @@ that sequence, not every possible Telegram event.
 | Save one conversation for offline reading | [Export one chat](https://github.com/phishdestroy/TgWitness/wiki/Chat-Export) |
 | Investigate across conversations | [Investigations](https://github.com/phishdestroy/TgWitness/wiki/Investigations) |
 | Hand over and verify evidence | [Exports and verification](https://github.com/phishdestroy/TgWitness/wiki/Exports-and-Verification) |
-| Retain an independent checkpoint | [Witness and Proof](https://github.com/phishdestroy/TgWitness/wiki/Witness-and-Proof) |
+| Retain an independent checkpoint | [Independent witness](https://github.com/phishdestroy/TgWitness/wiki/Independent-Witness) |
 | Send alerts or keep an encrypted remote copy | [Notifications](https://github.com/phishdestroy/TgWitness/wiki/Notifications) · [Off-site copy](https://github.com/phishdestroy/TgWitness/wiki/Off-site-Copy) |
 | Run on a server and recover after a problem | [Server and Docker](https://github.com/phishdestroy/TgWitness/wiki/Server-and-Docker) · [Backup and recovery](https://github.com/phishdestroy/TgWitness/wiki/Backup-and-Recovery) |
 | Fix a problem or understand a term | [Troubleshooting](https://github.com/phishdestroy/TgWitness/wiki/Troubleshooting) · [FAQ](https://github.com/phishdestroy/TgWitness/wiki/FAQ) · [Glossary](https://github.com/phishdestroy/TgWitness/wiki/Glossary) |
@@ -67,7 +67,7 @@ that sequence, not every possible Telegram event.
 
 | Connect & deploy | Preserve & verify | Find an answer |
 | --- | --- | --- |
-| [Proxies and connection routes](https://github.com/phishdestroy/TgWitness/wiki/Proxies) | [Witness and Proof](https://github.com/phishdestroy/TgWitness/wiki/Witness-and-Proof) | [Troubleshooting](https://github.com/phishdestroy/TgWitness/wiki/Troubleshooting) |
+| [Proxies and connection routes](https://github.com/phishdestroy/TgWitness/wiki/Proxies) | [Independent witness](https://github.com/phishdestroy/TgWitness/wiki/Independent-Witness) | [Troubleshooting](https://github.com/phishdestroy/TgWitness/wiki/Troubleshooting) |
 | [Servers and Docker](https://github.com/phishdestroy/TgWitness/wiki/Server-and-Docker) | [Backup and recovery](https://github.com/phishdestroy/TgWitness/wiki/Backup-and-Recovery) | [Frequently asked questions](https://github.com/phishdestroy/TgWitness/wiki/FAQ) |
 | [Hardened deployment](https://github.com/phishdestroy/TgWitness/blob/main/docs/HIGH-ASSURANCE.md) | [S3 off-site copy](https://phishdestroy.github.io/TgWitness/docs/exports/#s3) | [Glossary](https://github.com/phishdestroy/TgWitness/wiki/Glossary) |
 

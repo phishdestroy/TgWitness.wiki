@@ -48,7 +48,7 @@ No. Account permissions, connection failures, service behavior and process inter
 
 ## Can I use a bot token instead of a user account?
 
-The collector uses a Telegram user authorization through MTProto. A bot token is used separately by the optional witness or Proof broadcaster.
+The collector uses a Telegram user authorization through MTProto. A bot token is used separately by the optional witness.
 
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/readme-divider-static.svg"><img src="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/readme-divider.svg" width="1200" height="28" alt=""></picture>

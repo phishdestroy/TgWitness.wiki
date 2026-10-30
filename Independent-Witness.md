@@ -1,11 +1,11 @@
 <picture>
-  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/wiki-witness-and-proof-mobile-static.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/wiki-witness-and-proof-static.svg">
-  <source media="(max-width: 640px)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/wiki-witness-and-proof-mobile.svg">
-  <img src="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/wiki-witness-and-proof.svg" width="1200" alt="Keep an independent check. Retained checkpoints, witness records and public Proof.">
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/wiki-independent-witness-mobile-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/wiki-independent-witness-static.svg">
+  <source media="(max-width: 640px)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/wiki-independent-witness-mobile.svg">
+  <img src="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/wiki-independent-witness.svg" width="1200" alt="Keep an independent check. Retained checkpoints and independent witness records.">
 </picture>
 
-# Witness and public Proof
+# Independent witness
 
 **03 · INDEPENDENT CHECKS** · [All guides](https://github.com/phishdestroy/TgWitness/wiki/Home) · [Get help](https://github.com/phishdestroy/TgWitness/blob/main/.github/SUPPORT.md)
 
@@ -14,7 +14,6 @@
 
 - [Keep a boundary you can compare](#keep-a-boundary-you-can-compare)
 - [Set up a witness](#set-up-a-witness)
-- [Add a public Proof monitor](#add-a-public-proof-monitor)
 - [Interpret the result](#interpret-the-result)
 
 </details>
@@ -25,7 +24,6 @@
 | --- | --- |
 | Collector | Records what its Telegram account observes |
 | Witness | Fetches a signed journal boundary, signs its observation and can publish a channel post |
-| Proof monitor | Shows signed counters and health for several workspaces |
 | Controlled delivery test | Compares known send/edit/delete actions with captured evidence |
 
 A witness has its own key and a read-only token. That token cannot read messages, control the collector or obtain its Telegram session.
@@ -71,21 +69,8 @@ Check the witness log and actual channel posts. A last-poll time in the collecto
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/readme-divider-static.svg"><img src="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/readme-divider.svg" width="1200" height="28" alt=""></picture>
 
-## Add a public Proof monitor
-
-Start with the [Proof setup guide](https://github.com/phishdestroy/TgWitness/blob/main/docs/PROOF.md) and [configuration example](https://github.com/phishdestroy/TgWitness/blob/main/deploy/proof.config.example). Give each workspace a distinct collector fingerprint and its own read-only token file. Use neutral public labels.
-
-Check and start the native monitor:
-
-~~~sh
-python -m tgwitness.proof --config proof-config/proof.json --check-config
-python -m tgwitness.proof --config proof-config/proof.json
-~~~
-
-The default panel is on port 8790. It exposes counters, hashes and health rather than message text. Use a separate HTTPS hostname for public access and keep the collector's control panel protected.
-
 ## Interpret the result
 
 A witness on the same server provides a separate process and key, but not independent operator custody. A growing counter does not prove every message was captured. Compare downloaded proof receipts with the matching signed evidence archive, and use a controlled delivery test for specific events.
 
-**Next:** [Witness reference](https://github.com/phishdestroy/TgWitness/blob/main/docs/WITNESS.md) · [Proof and canary procedure](https://github.com/phishdestroy/TgWitness/blob/main/docs/PROOF.md) · [Evidence limits](https://github.com/phishdestroy/TgWitness/wiki/FAQ)
+**Next:** [Witness reference](https://github.com/phishdestroy/TgWitness/blob/main/docs/WITNESS.md) · [Evidence limits](https://github.com/phishdestroy/TgWitness/wiki/FAQ)

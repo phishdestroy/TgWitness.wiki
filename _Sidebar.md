@@ -17,7 +17,7 @@
 
 **03 · Independent checks**
 
-- [Witness and Proof](https://github.com/phishdestroy/TgWitness/wiki/Witness-and-Proof)
+- [Independent witness](https://github.com/phishdestroy/TgWitness/wiki/Independent-Witness)
 
 **04 · Run and protect**
 
