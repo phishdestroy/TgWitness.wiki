@@ -4,6 +4,6 @@
 
 Examples use fictional data. Keep account sessions, tokens, keys and real evidence out of public reports.
 
-[Taylor Wessing use restriction](https://github.com/phishdestroy/TgWitness/blob/main/docs/TAYLOR-WESSING-EXCLUSION.md) applies to the software under the current licence.
+TgWitness is MIT-licensed. [The maintainer's position on Taylor Wessing](https://github.com/phishdestroy/TgWitness/blob/main/docs/TAYLOR-WESSING-EXCLUSION.md) adds no licence condition.
 
 [NOTICE — Operator Incompatibility](https://github.com/phishdestroy/TgWitness/wiki/Operator-Incompatibility) · [Original statement](https://github.com/phishdestroy/TgWitness/blob/main/NOTICE)
