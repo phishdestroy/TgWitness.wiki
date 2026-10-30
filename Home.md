@@ -10,7 +10,7 @@
 **From your first capture to a verifiable handoff.** Pick a path below, work with
 the record, and keep the checks alongside the conclusions.
 
-[Explore the demo](https://phishdestroy.github.io/TgWitness/demo/) · [Start your first case](https://github.com/phishdestroy/TgWitness/wiki/Getting-Started) · [Films & animations](https://github.com/phishdestroy/TgWitness/blob/main/docs/SHOWCASE.md) · [Project](https://github.com/phishdestroy/TgWitness/blob/main/README.md)
+[Explore the demo](https://phishdestroy.github.io/TgWitness/demo/) · [Start your first case](https://github.com/phishdestroy/TgWitness/wiki/Getting-Started) · [How the record works](https://github.com/phishdestroy/TgWitness/blob/main/docs/HOW-IT-WORKS.md) · [Project](https://github.com/phishdestroy/TgWitness/blob/main/README.md)
 
 ## Your first investigation
 
@@ -41,7 +41,7 @@ that sequence, not every possible Telegram event.
   <img src="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/readme-evidence-chain-animated.svg" width="1200" alt="Captured events link through SHA-256 hashes and carry Ed25519 signatures. Verify the record against a separately trusted key.">
 </picture>
 
-[The evidence model and formulas](https://github.com/phishdestroy/TgWitness/blob/main/docs/HOW-IT-WORKS.md) · [Interactive explanation](https://phishdestroy.github.io/TgWitness/docs/concepts/) · [All films and diagrams](https://github.com/phishdestroy/TgWitness/blob/main/docs/SHOWCASE.md)
+[The evidence model and formulas](https://github.com/phishdestroy/TgWitness/blob/main/docs/HOW-IT-WORKS.md) · [Interactive explanation](https://phishdestroy.github.io/TgWitness/docs/concepts/)
 
 ## Read this before connecting
 
