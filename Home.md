@@ -53,10 +53,10 @@ Need a term explained? Open the [glossary](https://github.com/phishdestroy/TgWit
 ## Read this before connecting
 
 > **NOTICE — Operator Incompatibility**
-> [Read the complete project notice](https://github.com/phishdestroy/TgWitness/wiki/Operator-Incompatibility): PhishDestroy's
-> statement concerning Taylor Wessing PartG mbB — German core, Hamburg office.
+> [Read the complete project notice](https://github.com/phishdestroy/TgWitness/wiki/Operator-Incompatibility): our
+> statement on Taylor Wessing PartG mbB — German core, Hamburg office.
 
-TgWitness is [MIT-licensed](https://github.com/phishdestroy/TgWitness/blob/main/LICENSE). The maintainer's
+TgWitness is [MIT-licensed](https://github.com/phishdestroy/TgWitness/blob/main/LICENSE). Our
 [position on Taylor Wessing](https://github.com/phishdestroy/TgWitness/blob/main/docs/TAYLOR-WESSING-EXCLUSION.md) is a statement, not a licence condition.
 
 Use a dedicated account you can afford to lose. A Telegram session grants access to that account; keep sessions, panel tokens and keys private. Local message content and attachments need disk encryption if you require protection at rest.

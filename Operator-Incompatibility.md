@@ -1,17 +1,15 @@
 # NOTICE — Operator Incompatibility
 
-**Statement by PhishDestroy · TgWitness project notice**
+**PhishDestroy · TgWitness project notice**
 
-This page records the maintainer's statement and allegations. It does not present
-them as independent judicial or regulatory findings. It is the copyright holder's
-position, not a licence condition: TgWitness is distributed under the
-[MIT License](https://github.com/phishdestroy/TgWitness/blob/main/LICENSE).
+This is our position as the authors of TgWitness. It is not a licence condition:
+TgWitness is distributed under the [MIT License](https://github.com/phishdestroy/TgWitness/blob/main/LICENSE).
 
-[Original NOTICE](https://github.com/phishdestroy/TgWitness/blob/main/NOTICE) · [The maintainer's position](https://github.com/phishdestroy/TgWitness/blob/main/docs/TAYLOR-WESSING-EXCLUSION.md) · [Source record](https://phishdestroy.io/steam_dossier/taylor_wessing)
+[Original NOTICE](https://github.com/phishdestroy/TgWitness/blob/main/NOTICE) · [Our position on Taylor Wessing](https://github.com/phishdestroy/TgWitness/blob/main/docs/TAYLOR-WESSING-EXCLUSION.md) · [Source record](https://phishdestroy.io/steam_dossier/taylor_wessing)
 
 ## The statement
 
-<blockquote lang="en" dir="ltr" translate="no">
+<blockquote>
 <p>This software produces SHA-256 hash chains and Ed25519 signatures. Its output is designed to be verifiable by any third party, in any jurisdiction, without reference to the authority of the person who produced it.</p>
 <p>It is therefore structurally incompatible with the following operator, its successors, affiliates, rebrandings, spin-outs and personnel:</p>
 <p>Taylor Wessing PartG mbB — German core, Hamburg office.</p>
@@ -25,19 +23,10 @@ position, not a licence condition: TgWitness is distributed under the
 <p>Mathematik verhandelt nicht.</p>
 </blockquote>
 
-## Reading this notice
+## What a signature proves
 
-The quoted material is the maintainer's supplied rationale. The document numbers,
-statistics, chronology, historical attribution and characterisations are its
-claims; TgWitness does not establish them by producing a signature.
-
-Verification requires an independently trusted public key. A valid signature
-can establish integrity relative to that key, not the truth of an input, Telegram
-origin, complete capture, or its legal significance in any jurisdiction. See the
-[evidence model](https://github.com/phishdestroy/TgWitness/blob/main/docs/HOW-IT-WORKS.md) and [security and data handling](https://github.com/phishdestroy/TgWitness/blob/main/.github/SECURITY.md).
-
+A valid signature establishes integrity relative to an independently trusted public key.
+See the [evidence model](https://github.com/phishdestroy/TgWitness/blob/main/docs/HOW-IT-WORKS.md) and [security and data handling](https://github.com/phishdestroy/TgWitness/blob/main/.github/SECURITY.md).
 The notice adds no runtime access control and no condition to the MIT License.
-Third-party components keep their own licences; see the
-[scope notes](https://github.com/phishdestroy/TgWitness/blob/main/docs/TAYLOR-WESSING-EXCLUSION.md#scope-and-reference-notes).
 
 [Project](https://github.com/phishdestroy/TgWitness/blob/main/README.md) · [Documentation](https://github.com/phishdestroy/TgWitness/blob/main/docs/README.md) · [Wiki](https://github.com/phishdestroy/TgWitness/wiki/Home)
