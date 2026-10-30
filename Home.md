@@ -1,37 +1,47 @@
 <picture>
-  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/repository-cover-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/repository-cover-static.svg">
-  <source media="(max-width: 640px)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/repository-cover-mobile.webp">
-  <img src="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/repository-cover.webp" width="1200" alt="TgWitness — your Telegram observation workspace. Capture, investigate and verify.">
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/tgwitness-investigation-mobile-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/tgwitness-investigation-static.svg">
+  <source media="(max-width: 640px)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/tgwitness-investigation-mobile-animated.svg">
+  <img src="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/readme-investigation-animated.svg" width="1376" alt="TgWitness — Follow the trail. Preserve the evidence. Sources connect to a case file; captured records are preserved and a signed handoff is prepared. Illustrated workflow with fictional records.">
 </picture>
 
-# TgWitness Wiki
+# The investigation handbook
 
-[Project](https://github.com/phishdestroy/TgWitness/blob/main/README.md) · [Documentation](https://github.com/phishdestroy/TgWitness/blob/main/docs/README.md) · [Wiki](https://github.com/phishdestroy/TgWitness/wiki/Home) · [Support](https://github.com/phishdestroy/TgWitness/blob/main/.github/SUPPORT.md)
+**From your first capture to a verifiable handoff.** Pick a path below, work with
+the record, and keep the checks alongside the conclusions.
 
+[Explore the demo](https://phishdestroy.github.io/TgWitness/demo/) · [Start your first case](https://github.com/phishdestroy/TgWitness/wiki/Getting-Started) · [Films & animations](https://github.com/phishdestroy/TgWitness/blob/main/docs/SHOWCASE.md) · [Project](https://github.com/phishdestroy/TgWitness/blob/main/README.md)
 
-**From your first demo to a verifiable handoff.** Practical guides for observing
-Telegram, reviewing captured changes and running your own workspace.
+## Your first investigation
 
-[Try the demo](https://phishdestroy.github.io/TgWitness/demo/) · [Setup guide](https://github.com/phishdestroy/TgWitness/wiki/Getting-Started) · [Modes & evidence](https://phishdestroy.github.io/TgWitness/guides/modes.html) · [Find an answer](https://github.com/phishdestroy/TgWitness/wiki/FAQ)
+1. **Set up** — [connect a dedicated account](https://github.com/phishdestroy/TgWitness/wiki/Accounts).
+2. **Observe** — [choose your sources and capture scope](https://github.com/phishdestroy/TgWitness/wiki/Collection).
+3. **Investigate** — [trace the saved records across conversations](https://github.com/phishdestroy/TgWitness/wiki/Investigations).
+4. **Hand over** — [export the record and verify it](https://github.com/phishdestroy/TgWitness/wiki/Exports-and-Verification).
 
-## Choose a guide
+**First successful check:** a test message from a chat you control appears in the
+journal; its captured edit becomes another version; its deletion notice leaves
+the captured content available. Verify the signed export as well. This checks
+that sequence, not every possible Telegram event.
 
-| Set up your workspace | Work with the record |
-| --- | --- |
-| [Accounts](https://github.com/phishdestroy/TgWitness/wiki/Accounts) — phone, QR and session imports | [Collection](https://github.com/phishdestroy/TgWitness/wiki/Collection) — chats, folders and capture policy |
-| [Proxies](https://github.com/phishdestroy/TgWitness/wiki/Proxies) — choose a connection route | [Investigations](https://github.com/phishdestroy/TgWitness/wiki/Investigations) — follow a case across chats |
-| [Server and Docker](https://github.com/phishdestroy/TgWitness/wiki/Server-and-Docker) — leave a collector running | [Exports and verification](https://github.com/phishdestroy/TgWitness/wiki/Exports-and-Verification) — prepare a signed handoff |
-| [Backup and recovery](https://github.com/phishdestroy/TgWitness/wiki/Backup-and-Recovery) — protect your workspace | [Witness and Proof](https://github.com/phishdestroy/TgWitness/wiki/Witness-and-Proof) — independent checkpoints and public status |
+## Keep the investigation running
 
-![Observe, preserve and verify.](https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/workflow.svg)
+| Connect & deploy | Preserve & verify | Find an answer |
+| --- | --- | --- |
+| [Proxies and connection routes](https://github.com/phishdestroy/TgWitness/wiki/Proxies) | [Witness and Proof](https://github.com/phishdestroy/TgWitness/wiki/Witness-and-Proof) | [Troubleshooting](https://github.com/phishdestroy/TgWitness/wiki/Troubleshooting) |
+| [Servers and Docker](https://github.com/phishdestroy/TgWitness/wiki/Server-and-Docker) | [Backup and recovery](https://github.com/phishdestroy/TgWitness/wiki/Backup-and-Recovery) | [Frequently asked questions](https://github.com/phishdestroy/TgWitness/wiki/FAQ) |
+| [Hardened deployment](https://github.com/phishdestroy/TgWitness/blob/main/docs/HIGH-ASSURANCE.md) | [S3 off-site copy](https://phishdestroy.github.io/TgWitness/docs/exports/#s3) | [Glossary](https://github.com/phishdestroy/TgWitness/wiki/Glossary) |
 
-Need a term explained? Open the [glossary](https://github.com/phishdestroy/TgWitness/wiki/Glossary).
+## Understand the evidence
 
-[S3 off-site copy and recovery](https://phishdestroy.github.io/TgWitness/docs/exports/#s3) · [Troubleshooting](https://github.com/phishdestroy/TgWitness/wiki/Troubleshooting) · [Technical reference](https://github.com/phishdestroy/TgWitness/blob/main/docs/README.md)
+<picture>
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/case-chain-mobile-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/evidence-chain-static.svg">
+  <source media="(max-width: 640px)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/case-chain-mobile.svg">
+  <img src="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/readme-evidence-chain-animated.svg" width="1200" alt="Captured events link through SHA-256 hashes and carry Ed25519 signatures. Verify the record against a separately trusted key.">
+</picture>
 
-
-![Section divider](https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/divider.svg)
+[The evidence model and formulas](https://github.com/phishdestroy/TgWitness/blob/main/docs/HOW-IT-WORKS.md) · [Interactive explanation](https://phishdestroy.github.io/TgWitness/docs/concepts/) · [All films and diagrams](https://github.com/phishdestroy/TgWitness/blob/main/docs/SHOWCASE.md)
 
 ## Read this before connecting
 

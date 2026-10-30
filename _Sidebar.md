@@ -14,6 +14,7 @@
 - [Investigations](https://github.com/phishdestroy/TgWitness/wiki/Investigations)
 - [Exports and verification](https://github.com/phishdestroy/TgWitness/wiki/Exports-and-Verification)
 - [Witness and Proof](https://github.com/phishdestroy/TgWitness/wiki/Witness-and-Proof)
+- [Films and animated explanations](https://github.com/phishdestroy/TgWitness/blob/main/docs/SHOWCASE.md)
 
 **Run and maintain**
 
