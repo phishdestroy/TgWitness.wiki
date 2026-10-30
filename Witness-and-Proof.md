@@ -1,8 +1,24 @@
-![Keep an independent check — Checkpoints, signed counters and observation continuity.](https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/wiki-witness-and-proof.svg)
+<picture>
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/wiki-witness-and-proof-mobile-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/wiki-witness-and-proof-static.svg">
+  <source media="(max-width: 640px)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/wiki-witness-and-proof-mobile.svg">
+  <img src="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/wiki-witness-and-proof.svg" width="1200" alt="Keep an independent check. Retained checkpoints, witness records and public Proof.">
+</picture>
 
 # Witness and public Proof
 
-[Project](https://github.com/phishdestroy/TgWitness/blob/main/README.md) · [Documentation](https://github.com/phishdestroy/TgWitness/blob/main/docs/README.md) · [Wiki](https://github.com/phishdestroy/TgWitness/wiki/Home) · [Support](https://github.com/phishdestroy/TgWitness/blob/main/.github/SUPPORT.md)
+**03 · INDEPENDENT CHECKS** · [All guides](https://github.com/phishdestroy/TgWitness/wiki/Home) · [Get help](https://github.com/phishdestroy/TgWitness/blob/main/.github/SUPPORT.md)
+
+<details>
+<summary>On this page</summary>
+
+- [Keep a boundary you can compare](#keep-a-boundary-you-can-compare)
+- [Set up a witness](#set-up-a-witness)
+- [Add a public Proof monitor](#add-a-public-proof-monitor)
+- [Interpret the result](#interpret-the-result)
+
+</details>
+
 
 
 | Component | Purpose |

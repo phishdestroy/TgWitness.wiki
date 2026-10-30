@@ -1,8 +1,23 @@
-![Connect your workspace — A dedicated account, a clear scope and its own journal.](https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/wiki-accounts.svg)
+<picture>
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/wiki-accounts-mobile-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/wiki-accounts-static.svg">
+  <source media="(max-width: 640px)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/wiki-accounts-mobile.svg">
+  <img src="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/wiki-accounts.svg" width="1200" alt="Connect your workspace. Choose an account, sign in and confirm its identity.">
+</picture>
 
 # Accounts and workspaces
 
-[Project](https://github.com/phishdestroy/TgWitness/blob/main/README.md) · [Documentation](https://github.com/phishdestroy/TgWitness/blob/main/docs/README.md) · [Wiki](https://github.com/phishdestroy/TgWitness/wiki/Home) · [Support](https://github.com/phishdestroy/TgWitness/blob/main/.github/SUPPORT.md)
+**01 · CONNECT AND CAPTURE** · [All guides](https://github.com/phishdestroy/TgWitness/wiki/Home) · [Get help](https://github.com/phishdestroy/TgWitness/blob/main/.github/SUPPORT.md)
+
+<details>
+<summary>On this page</summary>
+
+- [Choose a sign-in method](#choose-a-sign-in-method)
+- [Connect and confirm](#connect-and-confirm)
+- [Add or remove a workspace](#add-or-remove-a-workspace)
+
+</details>
+
 
 
 Use a dedicated Telegram user account. Each workspace keeps its own authorization, journal, signing key, sources, proxy settings and attachment queue. One panel token controls all workspaces; they are not separate user roles.

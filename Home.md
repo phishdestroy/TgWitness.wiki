@@ -12,6 +12,17 @@ the record, and keep the checks alongside the conclusions.
 
 [Explore the demo](https://phishdestroy.github.io/TgWitness/demo/) · [Start your first case](https://github.com/phishdestroy/TgWitness/wiki/Getting-Started) · [How the record works](https://github.com/phishdestroy/TgWitness/blob/main/docs/HOW-IT-WORKS.md) · [Project](https://github.com/phishdestroy/TgWitness/blob/main/README.md)
 
+## From a chat to a case.
+
+<picture>
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/readme-features-mobile-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/readme-features-static.svg">
+  <source media="(max-width: 640px)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/readme-features-mobile.svg">
+  <img src="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/readme-features.svg" width="1200" alt="Export a chat, follow leads across recorded chats and retain observed changes. Three illustrated workflows.">
+</picture>
+
+Illustrated workflows. [Export a chat](https://github.com/phishdestroy/TgWitness/wiki/Chat-Export) · [Investigate](https://github.com/phishdestroy/TgWitness/wiki/Investigations) · [Capture changes](https://github.com/phishdestroy/TgWitness/wiki/Collection)
+
 ## Your first investigation
 
 1. **Set up** — [connect a dedicated account](https://github.com/phishdestroy/TgWitness/wiki/Accounts).
@@ -24,7 +35,22 @@ journal; its captured edit becomes another version; its deletion notice leaves
 the captured content available. Verify the signed export as well. This checks
 that sequence, not every possible Telegram event.
 
-## Keep the investigation running
+## Pick your task
+
+| I want to… | Open |
+| --- | --- |
+| Try TgWitness and connect an account | [Getting started](https://github.com/phishdestroy/TgWitness/wiki/Getting-Started) → [Accounts](https://github.com/phishdestroy/TgWitness/wiki/Accounts) |
+| Choose chats and keep observed changes | [Collection and coverage](https://github.com/phishdestroy/TgWitness/wiki/Collection) |
+| Save one conversation for offline reading | [Export one chat](https://github.com/phishdestroy/TgWitness/wiki/Chat-Export) |
+| Investigate across conversations | [Investigations](https://github.com/phishdestroy/TgWitness/wiki/Investigations) |
+| Hand over and verify evidence | [Exports and verification](https://github.com/phishdestroy/TgWitness/wiki/Exports-and-Verification) |
+| Retain an independent checkpoint | [Witness and Proof](https://github.com/phishdestroy/TgWitness/wiki/Witness-and-Proof) |
+| Send alerts or keep an encrypted remote copy | [Notifications](https://github.com/phishdestroy/TgWitness/wiki/Notifications) · [Off-site copy](https://github.com/phishdestroy/TgWitness/wiki/Off-site-Copy) |
+| Run on a server and recover after a problem | [Server and Docker](https://github.com/phishdestroy/TgWitness/wiki/Server-and-Docker) · [Backup and recovery](https://github.com/phishdestroy/TgWitness/wiki/Backup-and-Recovery) |
+| Fix a problem or understand a term | [Troubleshooting](https://github.com/phishdestroy/TgWitness/wiki/Troubleshooting) · [FAQ](https://github.com/phishdestroy/TgWitness/wiki/FAQ) · [Glossary](https://github.com/phishdestroy/TgWitness/wiki/Glossary) |
+
+<details>
+<summary><strong>Workspace setup and advanced guides</strong></summary>
 
 <picture>
   <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/readme-handbook-mobile-static.svg">
@@ -38,9 +64,6 @@ that sequence, not every possible Telegram event.
   <a href="https://github.com/phishdestroy/TgWitness/wiki/Investigations"><img src="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/readme-button-investigate.svg" height="34" alt="Investigation guide"></a>
   <a href="https://github.com/phishdestroy/TgWitness/wiki/Server-and-Docker"><img src="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/readme-button-maintain.svg" height="34" alt="Server and Docker deployment"></a>
 </p>
-
-<details>
-<summary><strong>All operating guides</strong> — connections, deployment, recovery and troubleshooting</summary>
 
 | Connect & deploy | Preserve & verify | Find an answer |
 | --- | --- | --- |

@@ -1,8 +1,25 @@
-![Hand over the evidence — Signed records, preserved files and a trusted fingerprint.](https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/wiki-exports-and-verification.svg)
+<picture>
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/wiki-exports-and-verification-mobile-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/wiki-exports-and-verification-static.svg">
+  <source media="(max-width: 640px)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/wiki-exports-and-verification-mobile.svg">
+  <img src="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/wiki-exports-and-verification.svg" width="1200" alt="Hand over the evidence. Choose the output. Retain the key. Verify the record.">
+</picture>
 
 # Exports and verification
 
-[Project](https://github.com/phishdestroy/TgWitness/blob/main/README.md) · [Documentation](https://github.com/phishdestroy/TgWitness/blob/main/docs/README.md) · [Wiki](https://github.com/phishdestroy/TgWitness/wiki/Home) · [Support](https://github.com/phishdestroy/TgWitness/blob/main/.github/SUPPORT.md)
+**02 · INVESTIGATE AND EXPORT** · [All guides](https://github.com/phishdestroy/TgWitness/wiki/Home) · [Get help](https://github.com/phishdestroy/TgWitness/blob/main/.github/SUPPORT.md)
+
+<details>
+<summary>On this page</summary>
+
+- [See why the checks fit together](#see-why-the-checks-fit-together)
+- [Choose the right output](#choose-the-right-output)
+- [Make a handoff](#make-a-handoff)
+- [Verify independently](#verify-independently)
+- [Download a large export](#download-a-large-export)
+
+</details>
+
 
 
 ## See why the checks fit together
