@@ -43,6 +43,7 @@ that sequence, not every possible Telegram event.
 | Choose chats and keep observed changes | [Collection and coverage](https://github.com/phishdestroy/TgWitness/wiki/Collection) |
 | Save one conversation for offline reading | [Export one chat](https://github.com/phishdestroy/TgWitness/wiki/Chat-Export) |
 | Investigate across conversations | [Investigations](https://github.com/phishdestroy/TgWitness/wiki/Investigations) |
+| Load history, search with AI or connect other tools | [Archive and integrations](https://github.com/phishdestroy/TgWitness/wiki/Archive-and-Integrations) |
 | Hand over and verify evidence | [Exports and verification](https://github.com/phishdestroy/TgWitness/wiki/Exports-and-Verification) |
 | Retain an independent checkpoint | [Independent witness](https://github.com/phishdestroy/TgWitness/wiki/Independent-Witness) |
 | Send alerts or keep an encrypted remote copy | [Notifications](https://github.com/phishdestroy/TgWitness/wiki/Notifications) · [Off-site copy](https://github.com/phishdestroy/TgWitness/wiki/Off-site-Copy) |
@@ -51,6 +52,8 @@ that sequence, not every possible Telegram event.
 
 <details>
 <summary><strong>Workspace setup and advanced guides</strong></summary>
+
+**Share an investigation:** [issue scoped access](https://github.com/phishdestroy/TgWitness/wiki/Access) to chosen accounts and chats, with separate permissions, expiry and revocable sessions. [Choose proxy routes and IP modes](https://github.com/phishdestroy/TgWitness/wiki/Proxies) for collection and external requests.
 
 <picture>
   <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/readme-handbook-mobile-static.svg">

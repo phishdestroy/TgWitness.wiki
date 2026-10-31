@@ -9,15 +9,6 @@
 
 **05 · FIND AN ANSWER** · [All guides](https://github.com/phishdestroy/TgWitness/wiki/Home) · [Get help](https://github.com/phishdestroy/TgWitness/blob/main/.github/SUPPORT.md)
 
-<details>
-<summary>On this page</summary>
-
-
-
-</details>
-
-
-
 | Term | Meaning in TgWitness |
 | --- | --- |
 | Workspace | One account's local session, journal, signing identity, sources and settings |

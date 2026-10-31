@@ -13,6 +13,7 @@
 
 - [Export one chat](https://github.com/phishdestroy/TgWitness/wiki/Chat-Export)
 - [Investigations](https://github.com/phishdestroy/TgWitness/wiki/Investigations)
+- [Archive, AI and integrations](https://github.com/phishdestroy/TgWitness/wiki/Archive-and-Integrations)
 - [Exports and verification](https://github.com/phishdestroy/TgWitness/wiki/Exports-and-Verification)
 
 **03 · Independent checks**
@@ -21,6 +22,7 @@
 
 **04 · Run and protect**
 
+- [Access and permissions](https://github.com/phishdestroy/TgWitness/wiki/Access)
 - [Server and Docker](https://github.com/phishdestroy/TgWitness/wiki/Server-and-Docker)
 - [Notifications](https://github.com/phishdestroy/TgWitness/wiki/Notifications)
 - [Encrypted off-site copy](https://github.com/phishdestroy/TgWitness/wiki/Off-site-Copy)
