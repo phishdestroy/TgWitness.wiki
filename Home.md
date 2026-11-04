@@ -7,8 +7,7 @@
 
 # The investigation handbook
 
-**From your first capture to a verifiable handoff.** Pick a path below, work with
-the record, and keep the checks alongside the conclusions.
+From the first captured message to an export someone else can check.
 
 [Explore the demo](https://phishdestroy.github.io/TgWitness/demo/) · [Start your first case](https://github.com/phishdestroy/TgWitness/wiki/Getting-Started) · [How the record works](https://github.com/phishdestroy/TgWitness/blob/main/docs/HOW-IT-WORKS.md) · [Project](https://github.com/phishdestroy/TgWitness/blob/main/README.md)
 
@@ -21,39 +20,41 @@ the record, and keep the checks alongside the conclusions.
   <img src="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/readme-features.svg" width="1200" alt="Export a chat, follow leads across recorded chats and retain observed changes. Three illustrated workflows.">
 </picture>
 
-Illustrated workflows. [Export a chat](https://github.com/phishdestroy/TgWitness/wiki/Chat-Export) · [Investigate](https://github.com/phishdestroy/TgWitness/wiki/Investigations) · [Capture changes](https://github.com/phishdestroy/TgWitness/wiki/Collection)
+[Export a chat](https://github.com/phishdestroy/TgWitness/wiki/Chat-Export) · [Investigate](https://github.com/phishdestroy/TgWitness/wiki/Investigations) · [Capture changes](https://github.com/phishdestroy/TgWitness/wiki/Collection)
 
 ## Your first investigation
 
-1. **Set up** — [connect a dedicated account](https://github.com/phishdestroy/TgWitness/wiki/Accounts).
-2. **Observe** — [choose your sources and capture scope](https://github.com/phishdestroy/TgWitness/wiki/Collection).
-3. **Investigate** — [trace the saved records across conversations](https://github.com/phishdestroy/TgWitness/wiki/Investigations).
-4. **Hand over** — [export the record and verify it](https://github.com/phishdestroy/TgWitness/wiki/Exports-and-Verification).
+1. [Connect a dedicated account](https://github.com/phishdestroy/TgWitness/wiki/Accounts)
+2. [Pick sources and scope](https://github.com/phishdestroy/TgWitness/wiki/Collection)
+3. [Follow the records across chats](https://github.com/phishdestroy/TgWitness/wiki/Investigations)
+4. [Export and verify](https://github.com/phishdestroy/TgWitness/wiki/Exports-and-Verification)
 
-**First successful check:** a test message from a chat you control appears in the
-journal; its captured edit becomes another version; its deletion notice leaves
-the captured content available. Verify the signed export as well. This checks
-that sequence, not every possible Telegram event.
+Quick sanity check: send a test message in a chat you control, edit it, delete it. You
+should see the message, a second version, and the content still there after the deletion.
+Then verify the export and keep the result with the test archive.
 
 ## Pick your task
 
 | I want to… | Open |
 | --- | --- |
-| Try TgWitness and connect an account | [Getting started](https://github.com/phishdestroy/TgWitness/wiki/Getting-Started) → [Accounts](https://github.com/phishdestroy/TgWitness/wiki/Accounts) |
-| Choose chats and keep observed changes | [Collection and coverage](https://github.com/phishdestroy/TgWitness/wiki/Collection) |
-| Save one conversation for offline reading | [Export one chat](https://github.com/phishdestroy/TgWitness/wiki/Chat-Export) |
-| Investigate across conversations | [Investigations](https://github.com/phishdestroy/TgWitness/wiki/Investigations) |
-| Load history, search with AI or connect other tools | [Archive and integrations](https://github.com/phishdestroy/TgWitness/wiki/Archive-and-Integrations) |
-| Hand over and verify evidence | [Exports and verification](https://github.com/phishdestroy/TgWitness/wiki/Exports-and-Verification) |
-| Retain an independent checkpoint | [Independent witness](https://github.com/phishdestroy/TgWitness/wiki/Independent-Witness) |
-| Send alerts or keep an encrypted remote copy | [Notifications](https://github.com/phishdestroy/TgWitness/wiki/Notifications) · [Off-site copy](https://github.com/phishdestroy/TgWitness/wiki/Off-site-Copy) |
-| Run on a server and recover after a problem | [Server and Docker](https://github.com/phishdestroy/TgWitness/wiki/Server-and-Docker) · [Backup and recovery](https://github.com/phishdestroy/TgWitness/wiki/Backup-and-Recovery) |
-| Fix a problem or understand a term | [Troubleshooting](https://github.com/phishdestroy/TgWitness/wiki/Troubleshooting) · [FAQ](https://github.com/phishdestroy/TgWitness/wiki/FAQ) · [Glossary](https://github.com/phishdestroy/TgWitness/wiki/Glossary) |
+| Try it and connect an account | [Getting started](https://github.com/phishdestroy/TgWitness/wiki/Getting-Started) → [Accounts](https://github.com/phishdestroy/TgWitness/wiki/Accounts) |
+| Know what every screen does | [Panel guide](https://github.com/phishdestroy/TgWitness/blob/main/docs/PANEL.md) |
+| Choose chats, keep changes | [Collection and coverage](https://github.com/phishdestroy/TgWitness/wiki/Collection) |
+| Save one chat for offline reading | [Export one chat](https://github.com/phishdestroy/TgWitness/wiki/Chat-Export) |
+| Run several accounts as a group | [Accounts](https://github.com/phishdestroy/TgWitness/wiki/Accounts#import-accounts-and-share-settings) |
+| Investigate across chats | [Investigations](https://github.com/phishdestroy/TgWitness/wiki/Investigations) |
+| Keep team notes | [Case Board](https://github.com/phishdestroy/TgWitness/wiki/Investigations#organize-and-review-on-case-board) |
+| Load history, use AI, connect tools | [Archive and integrations](https://github.com/phishdestroy/TgWitness/wiki/Archive-and-Integrations) |
+| Hand over and verify | [Exports and verification](https://github.com/phishdestroy/TgWitness/wiki/Exports-and-Verification) |
+| Keep an independent checkpoint | [Independent witness](https://github.com/phishdestroy/TgWitness/wiki/Independent-Witness) · [Protection modes](https://github.com/phishdestroy/TgWitness/blob/main/docs/PANEL.md#protection-modes) |
+| Alerts, encrypted remote copy | [Notifications](https://github.com/phishdestroy/TgWitness/wiki/Notifications) · [Off-site copy](https://github.com/phishdestroy/TgWitness/wiki/Off-site-Copy) |
+| Run on a server, recover | [Server and Docker](https://github.com/phishdestroy/TgWitness/wiki/Server-and-Docker) · [Backup and recovery](https://github.com/phishdestroy/TgWitness/wiki/Backup-and-Recovery) |
+| Fix something, look up a term | [Troubleshooting](https://github.com/phishdestroy/TgWitness/wiki/Troubleshooting) · [FAQ](https://github.com/phishdestroy/TgWitness/wiki/FAQ) · [Glossary](https://github.com/phishdestroy/TgWitness/wiki/Glossary) |
 
 <details>
-<summary><strong>Workspace setup and advanced guides</strong></summary>
+<summary><strong>Setup and advanced guides</strong></summary>
 
-**Share an investigation:** [issue scoped access](https://github.com/phishdestroy/TgWitness/wiki/Access) to chosen accounts and chats, with separate permissions, expiry and revocable sessions. [Choose proxy routes and IP modes](https://github.com/phishdestroy/TgWitness/wiki/Proxies) for collection and external requests.
+[Give others scoped access](https://github.com/phishdestroy/TgWitness/wiki/Access) to chosen accounts and chats. [Pick proxy routes and IP modes](https://github.com/phishdestroy/TgWitness/wiki/Proxies).
 
 <picture>
   <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/readme-handbook-mobile-static.svg">
@@ -98,12 +99,16 @@ that sequence, not every possible Telegram event.
 TgWitness is [MIT-licensed](https://github.com/phishdestroy/TgWitness/blob/main/LICENSE). Our
 [position on Taylor Wessing](https://github.com/phishdestroy/TgWitness/blob/main/docs/TAYLOR-WESSING-EXCLUSION.md) is a statement, not a licence condition.
 
-Use a dedicated account you can afford to lose. A Telegram session grants access to that account; keep sessions, panel tokens and keys private. Local message content and attachments need disk encryption if you require protection at rest.
+Use an account you can afford to lose. A session is full access to that account, so keep
+sessions, panel tokens and keys to yourself. Messages and files on disk aren't encrypted
+by TgWitness, use disk encryption.
 
-A signature establishes integrity relative to a trusted key. It does not prove that Telegram created a message, that collection was complete, or that an operator could not fabricate a journal.
+Verify the signed archive with a key fingerprint and checkpoint kept elsewhere. It checks
+the saved records and files, and the archive reports the collection period and any gaps.
+[Export and verify](https://github.com/phishdestroy/TgWitness/wiki/Exports-and-Verification).
 
 ## Project and help
 
 [Project overview](https://github.com/phishdestroy/TgWitness/blob/main/README.md) · [Complete project guide](https://github.com/phishdestroy/TgWitness/blob/main/docs/PROJECT-GUIDE.md) · [Technical documentation](https://github.com/phishdestroy/TgWitness/blob/main/docs/README.md) · [Verification record](https://github.com/phishdestroy/TgWitness/blob/main/docs/VERIFICATION.md) · [Get help](https://github.com/phishdestroy/TgWitness/blob/main/.github/SUPPORT.md) · [Contribute](https://github.com/phishdestroy/TgWitness/blob/main/.github/CONTRIBUTING.md) · [Report a vulnerability](https://github.com/phishdestroy/TgWitness/blob/main/.github/SECURITY.md)
 
-UI labels in this wiki follow the English interface. Labels may differ between releases.
+Labels here follow the English interface and can drift between releases.

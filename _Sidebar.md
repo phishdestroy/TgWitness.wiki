@@ -2,6 +2,7 @@
 
 - [Home](https://github.com/phishdestroy/TgWitness/wiki/Home)
 - [Getting started](https://github.com/phishdestroy/TgWitness/wiki/Getting-Started)
+- [Panel guide](https://github.com/phishdestroy/TgWitness/blob/main/docs/PANEL.md)
 
 **01 · Connect and capture**
 
@@ -13,6 +14,8 @@
 
 - [Export one chat](https://github.com/phishdestroy/TgWitness/wiki/Chat-Export)
 - [Investigations](https://github.com/phishdestroy/TgWitness/wiki/Investigations)
+- [Case Board](https://github.com/phishdestroy/TgWitness/blob/main/docs/CASE-BOARD.md)
+- [Report studio](https://github.com/phishdestroy/TgWitness/blob/main/docs/CASE_REPORTS.md)
 - [Archive, AI and integrations](https://github.com/phishdestroy/TgWitness/wiki/Archive-and-Integrations)
 - [Exports and verification](https://github.com/phishdestroy/TgWitness/wiki/Exports-and-Verification)
 
