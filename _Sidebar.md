@@ -40,7 +40,6 @@
 **Project and author**
 
 - [Ethical notice & historical continuity](https://github.com/phishdestroy/TgWitness/wiki/Operator-Incompatibility)
-- [Our position on Taylor Wessing](https://github.com/phishdestroy/TgWitness/blob/main/docs/TAYLOR-WESSING-EXCLUSION.md)
 - [Complete project guide](https://github.com/phishdestroy/TgWitness/blob/main/docs/PROJECT-GUIDE.md)
 - [Technical documentation](https://github.com/phishdestroy/TgWitness/blob/main/docs/README.md)
 - [What has been tested](https://github.com/phishdestroy/TgWitness/blob/main/docs/VERIFICATION.md)
