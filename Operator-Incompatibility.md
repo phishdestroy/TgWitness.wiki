@@ -73,6 +73,6 @@ We do not know by what right the corporation was exempt from GDPR, but their eli
 
 ---
 
-[MIT License](https://github.com/phishdestroy/TgWitness/blob/main/LICENSE) · [Technical notice](https://github.com/phishdestroy/TgWitness/blob/main/docs/OPERATOR-INCOMPATIBILITY.md) · [Original NOTICE](https://github.com/phishdestroy/TgWitness/blob/main/NOTICE)
+[MIT License](https://github.com/phishdestroy/TgWitness/blob/main/LICENSE) · [Technical notice](https://github.com/phishdestroy/TgWitness/blob/main/docs/OPERATOR-INCOMPATIBILITY.md) · [The 106-day GDPR file](https://github.com/phishdestroy/TgWitness/blob/main/docs/TAYLOR-WESSING-GDPR-FILE.md) · [Original NOTICE](https://github.com/phishdestroy/TgWitness/blob/main/NOTICE)
 
 [Project](https://github.com/phishdestroy/TgWitness/blob/main/README.md) · [Documentation](https://github.com/phishdestroy/TgWitness/blob/main/docs/README.md) · [Wiki](https://github.com/phishdestroy/TgWitness/wiki/Home)
