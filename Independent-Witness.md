@@ -39,10 +39,10 @@ the collector or get the Telegram session.
 </picture>
 
 An export can be longer than a checkpoint. Check the checkpoint signature, then compare
-the hash at its record count. A shorter export can't match it, and a matching boundary
-doesn't replace checking every event. The collector key signs the checkpoint, so it only
-counts if the recipient got it before the archive, through another channel. It is a
-supporting check, not the minimum for evidence.
+the hash at its record count. A shorter export can't match it; a matching boundary
+confirms the prefix, and verification checks every event. The collector key signs the
+checkpoint, so it counts when the recipient got it before the archive, through another
+channel. It is an optional supporting check.
 
 [Open the full-size animation](https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/casework-checkpoint.svg) · [Static diagram](https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/casework-checkpoint-static.svg) · [Exact checkpoint formula](https://github.com/phishdestroy/TgWitness/blob/main/docs/HOW-IT-WORKS.md#what-an-earlier-checkpoint-adds)
 
@@ -74,14 +74,13 @@ Look at the witness log and the channel itself. "Last poll" in the collector onl
 
 ## Interpret the result
 
-A witness on the same server is a separate process and key, but the same person still runs
-it. The verifier sees only a second key; who controls it is up to your custody records.
-The witness journal is a supporting check. Its posts give external time: with
+A witness on another host, under another custodian, adds an independent key; custody
+records show who holds it. The witness journal is a supporting check. Its posts give external time: with
 `--channel https://t.me/s/CHANNEL` the verifier reads the date Telegram set on each post,
 skipping edited posts. Dates in a Telegram Desktop `result.json` are supplied metadata,
 not independent time.
 
-A growing counter doesn't mean nothing was missed. Compare proof receipts with the
+A growing counter shows that the witness is active. Compare proof receipts with the
 matching evidence archive, and use a controlled test for specific events.
 
 **Next:** [Witness reference](https://github.com/phishdestroy/TgWitness/blob/main/docs/WITNESS.md) · [Evidence limits](https://github.com/phishdestroy/TgWitness/wiki/FAQ)
