@@ -2,6 +2,8 @@
 
 - [Home](https://github.com/phishdestroy/TgWitness/wiki/Home)
 - [Getting started](https://github.com/phishdestroy/TgWitness/wiki/Getting-Started)
+- [Download chats](https://github.com/phishdestroy/TgWitness/wiki/Chat-Export)
+- [Reports and charts](https://github.com/phishdestroy/TgWitness/blob/main/docs/CASE_REPORTS.md)
 - [Panel guide](https://github.com/phishdestroy/TgWitness/blob/main/docs/PANEL.md)
 
 **01 · Connect and capture**

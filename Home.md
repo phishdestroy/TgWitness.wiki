@@ -5,11 +5,20 @@
   <img src="https://github.com/phishdestroy/TgWitness/wiki/assets/presentation/casework-handbook.svg" width="1440" alt="TgWitness — Work the case. Keep the record. An illustrated sequence follows a captured message, its edit and the retained record.">
 </picture>
 
-# The investigation handbook
+# The TgWitness handbook
 
-From the first captured message to an export someone else can check.
+Download chats, follow changes or prepare a case. Start with the task you need.
 
-[Explore the demo](https://phishdestroy.github.io/TgWitness/demo/) · [Start your first case](https://github.com/phishdestroy/TgWitness/wiki/Getting-Started) · [How the record works](https://github.com/phishdestroy/TgWitness/blob/main/docs/HOW-IT-WORKS.md) · [Project](https://github.com/phishdestroy/TgWitness/blob/main/README.md)
+[Explore the demo](https://phishdestroy.github.io/TgWitness/demo/) · [Set up TgWitness](https://github.com/phishdestroy/TgWitness/wiki/Getting-Started) · [How the record works](https://github.com/phishdestroy/TgWitness/blob/main/docs/HOW-IT-WORKS.md) · [Project](https://github.com/phishdestroy/TgWitness/blob/main/README.md)
+
+## Start with your task
+
+| Task in the panel | Start here |
+| --- | --- |
+| **Just download** | [Export one chat](https://github.com/phishdestroy/TgWitness/wiki/Chat-Export) or [download an account](https://github.com/phishdestroy/TgWitness/blob/main/docs/ACCOUNT-EXPORT.md). Read the HTML archive, save media and keep JSON for other tools. |
+| **Follow chats** | [Choose sources and coverage](https://github.com/phishdestroy/TgWitness/wiki/Collection). Keep accessible history, captured edits and deletion notices. |
+| **Evidence for a case** | [Investigate saved records](https://github.com/phishdestroy/TgWitness/wiki/Investigations), [prepare a report](https://github.com/phishdestroy/TgWitness/blob/main/docs/CASE_REPORTS.md) and [verify the export](https://github.com/phishdestroy/TgWitness/wiki/Exports-and-Verification). |
+
 
 ## From a chat to a case.
 
@@ -24,6 +33,8 @@ From the first captured message to an export someone else can check.
 
 ## Your first investigation
 
+From the first captured message to an export someone else can check.
+
 1. [Connect a dedicated account](https://github.com/phishdestroy/TgWitness/wiki/Accounts)
 2. [Pick sources and scope](https://github.com/phishdestroy/TgWitness/wiki/Collection)
 3. [Follow the records across chats](https://github.com/phishdestroy/TgWitness/wiki/Investigations)
@@ -33,7 +44,10 @@ Quick sanity check: send a test message in a chat you control, edit it, delete i
 should see the message, a second version, and the content still there after the deletion.
 Then verify the export and keep the result with the test archive.
 
-## Pick your task
+<a name="pick-your-task"></a>
+
+<details>
+<summary><strong>All handbook topics · panel, accounts, integrations, backups and troubleshooting</strong></summary>
 
 | I want to… | Open |
 | --- | --- |
@@ -50,6 +64,8 @@ Then verify the export and keep the result with the test archive.
 | Alerts, encrypted remote copy | [Notifications](https://github.com/phishdestroy/TgWitness/wiki/Notifications) · [Off-site copy](https://github.com/phishdestroy/TgWitness/wiki/Off-site-Copy) |
 | Run on a server, recover | [Server and Docker](https://github.com/phishdestroy/TgWitness/wiki/Server-and-Docker) · [Backup and recovery](https://github.com/phishdestroy/TgWitness/wiki/Backup-and-Recovery) |
 | Fix something, look up a term | [Troubleshooting](https://github.com/phishdestroy/TgWitness/wiki/Troubleshooting) · [FAQ](https://github.com/phishdestroy/TgWitness/wiki/FAQ) · [Glossary](https://github.com/phishdestroy/TgWitness/wiki/Glossary) |
+
+</details>
 
 <details>
 <summary><strong>Setup and advanced guides</strong></summary>
